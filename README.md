@@ -26,6 +26,19 @@ I build production Python services and AI-powered systems: async APIs that hold 
 **[fastapi-sqlalchemy-async-patterns](https://github.com/AyushKaushik-BD/fastapi-sqlalchemy-async-patterns)**
 Production-ready async architecture patterns for FastAPI and SQLAlchemy 2.0, focused on lifecycle management, async safety, and real-world scalability.
 
+## Writing
+
+I write in depth about backend and AI engineering at **[logiclooptech.dev](https://www.logiclooptech.dev)**: production FastAPI, AI agents, RAG systems, and the bugs worth understanding.
+
+Some places to start:
+
+- [FastAPI in Production: The Complete Deployment Guide](https://www.logiclooptech.dev/fastapi-in-production-the-complete-deployment-guide-docker-workers-scaling-and-best-practices/)
+- [FastAPI Session Leak Detection in Production](https://www.logiclooptech.dev/fastapi-session-leak-detection-sqlalchemy-long-running/)
+- [Building a Robust RAG Pipeline Architecture for Production](https://www.logiclooptech.dev/building-a-robust-rag-pipeline-architecture-for-production/)
+
 ## Get in touch
+
+- Website: [logiclooptech.dev](https://www.logiclooptech.dev)
+- Work with me: [logiclooptech.dev/hire](https://www.logiclooptech.dev/hire/)
 
 - Email: [ayush.kaushik@scalabilityengineers.com](mailto:ayush.kaushik@scalabilityengineers.com)
